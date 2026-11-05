@@ -1,0 +1,17 @@
+{
+  "name": "aqi-monitor-backend",
+  "version": "1.0.0",
+  "description": "Backend server for AQI Monitor using AQICN API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "set NODE_TLS_REJECT_UNAUTHORIZED=0&& node server.js",
+    "dev": "set NODE_TLS_REJECT_UNAUTHORIZED=0&& node server.js"
+  },
+  "author": "Pranav Rajesh",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5"
+  }
+}

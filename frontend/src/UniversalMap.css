@@ -1,0 +1,98 @@
+/* Leaflet Marker Cluster Styles */
+.aqi-cluster-icon {
+    background: transparent;
+    border: none;
+}
+
+/* Individual Marker Styles (Copied for safety) */
+.aqi-marker-icon {
+    background: transparent;
+    border: none;
+}
+
+.aqi-marker {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    font-weight: 800;
+    font-size: 14px;
+    border: 2px solid white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    width: 100%;
+    height: 100%;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+    /* Added text shadow for readability */
+}
+
+/* Marker Colors */
+.marker-good {
+    background: #009966;
+}
+
+.marker-moderate {
+    background: #ffde33;
+    color: #5d4d1e;
+}
+
+/* Dark text for yellow */
+.marker-sensitive {
+    background: #ff9933;
+}
+
+.marker-unhealthy {
+    background: #cc0033;
+}
+
+.marker-very-unhealthy {
+    background: #660099;
+}
+
+.marker-hazardous {
+    background: #7e0023;
+}
+
+.marker-cluster-small {
+    background-color: rgba(181, 226, 140, 0.6);
+}
+
+.marker-cluster-small div {
+    background-color: rgba(110, 204, 57, 0.6);
+}
+
+.marker-cluster-medium {
+    background-color: rgba(241, 211, 87, 0.6);
+}
+
+.marker-cluster-medium div {
+    background-color: rgba(240, 194, 12, 0.6);
+}
+
+.marker-cluster-large {
+    background-color: rgba(253, 156, 115, 0.6);
+}
+
+.marker-cluster-large div {
+    background-color: rgba(241, 128, 23, 0.6);
+}
+
+.marker-cluster {
+    background-clip: padding-box;
+    border-radius: 20px;
+}
+
+.marker-cluster div {
+    width: 30px;
+    height: 30px;
+    margin-left: 5px;
+    margin-top: 5px;
+    text-align: center;
+    border-radius: 15px;
+    font: 12px "Helvetica Neue", Arial, Helvetica, sans-serif;
+    color: #000;
+}
+
+.marker-cluster span {
+    line-height: 30px;
+}

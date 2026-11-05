@@ -1,0 +1,6 @@
+flask
+flask-cors
+matplotlib
+fpdf2
+requests
+pandas
